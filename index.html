@@ -47,6 +47,13 @@
   <div class="grid">
 
     <article class="card">
+      <h3><a href="https://github.com/pierrick-vignal/dvf-real-estate-pipeline-aws">dvf-real-estate-pipeline-aws</a></h3>
+      <p class="kind">Personal project</p>
+      <p>Pipeline on French property transactions (DVF open data, Hérault 2024): S3, Glue and Athena, a star schema built with dbt (28/28 tests on DuckDB and on Athena), Terraform with remote state, a CI pipeline, a locally run Airflow DAG and a measured cost report (about 0.006 USD on Athena). One department and one year, not the national dataset.</p>
+      <p class="tags"><span>AWS</span><span>dbt</span><span>Terraform</span><span>Athena</span><span>Python</span></p>
+    </article>
+
+    <article class="card">
       <h3><a href="https://github.com/pierrick-vignal/cfd-benchmark-suite">cfd-benchmark-suite</a></h3>
       <p class="kind">Master's thesis</p>
       <p>Reproducible benchmark for CFD flow prediction: a lattice Boltzmann dataset with fixed splits, metrics, a FastAPI scoring platform with a leaderboard, tests, CI and Docker. The reference data are simulated (2D laminar flow), not experimental.</p>
@@ -63,7 +70,7 @@
     <article class="card">
       <h3><a href="https://github.com/pierrick-vignal/paris-metro-resilience">paris-metro-resilience</a></h3>
       <p class="kind">Team project, IA Pau Data Challenge (Alstom)</p>
-      <p>Graph model of the Paris metro (307 stations, 377 connections) with 93,942 passenger trips. Simulates the removal of each of the 368 bypassable connections and ranks the most critical ones. My own cleaned and fixed version of the challenge code.</p>
+      <p>Graph model of the Paris metro (307 stations, 377 connections) with 93,942 passenger trips. Simulates the removal of each of the 368 bypassable connections and ranks the most critical ones. My own cleaned and fixed version of the challenge code, plus a GNN experiment for shortest paths on disrupted networks (F1 0.65 against 0.56 for a static baseline, below the exact algorithm).</p>
       <p class="tags"><span>Python</span><span>networkx</span><span>pandas</span></p>
     </article>
 
@@ -81,12 +88,19 @@
       <p class="tags"><span>C</span><span>GSL/CBLAS</span><span>GCC/ICC</span></p>
     </article>
 
+    <article class="card">
+      <h3><a href="https://github.com/pierrick-vignal/distributed-training-lab">distributed-training-lab</a></h3>
+      <p class="kind">Coursework, Universidade da Coruña</p>
+      <p>DistilBERT fine-tuning on SQuAD: a single-GPU PyTorch baseline, and a PyTorch Lightning DDP version written for a SLURM cluster. The multi-node benchmark has not been run yet.</p>
+      <p class="tags"><span>PyTorch</span><span>Lightning</span><span>Transformers</span></p>
+    </article>
+
   </div>
 </section>
 
 <section aria-labelledby="stack">
   <h2 id="stack">Stack</h2>
-  <p class="tags big"><span>AWS</span><span>Python</span><span>SQL</span><span>Power BI</span><span>Docker</span><span>Terraform</span><span>GitLab CI/CD</span><span>Git</span><span>pandas</span><span>scikit-learn</span><span>PyTorch</span><span>C / CUDA</span><span>FastAPI</span></p>
+  <p class="tags big"><span>AWS</span><span>Python</span><span>SQL</span><span>Power BI</span><span>Docker</span><span>Terraform</span><span>dbt</span><span>GitLab CI/CD</span><span>Git</span><span>pandas</span><span>scikit-learn</span><span>PyTorch</span><span>C / CUDA</span><span>FastAPI</span></p>
 </section>
 
 <footer>
