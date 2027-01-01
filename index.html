@@ -36,14 +36,14 @@ h2{font:600 .8rem var(--sans);letter-spacing:.14em;text-transform:uppercase;colo
 .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.9rem 0 0;padding:0}.tags span{font-size:.76rem;color:var(--a1);border:1px solid var(--line);border-radius:99px;padding:.1rem .7rem;background:var(--chip)}.tags.big span{font-size:.85rem;padding:.25rem .9rem}
 .timeline{list-style:none;margin:0;padding:0;display:grid;gap:1.3rem}.timeline li{border-left:2px solid var(--line);padding-left:1.1rem}.timeline time{display:block;font-size:.8rem;color:var(--a1);font-weight:600}.timeline b{display:block}.timeline span{color:var(--soft);font-size:.95rem}
 .more{margin-top:1.4rem}.foot,.sidefoot{color:var(--muted);font-size:.85rem}
-.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:2.5rem;align-items:center}.hv .t{font-size:14px}.hv .t2{font-size:13px}.hv{width:100%;height:auto;display:block;border-radius:14px}.flow{stroke-dasharray:6 6;animation:fl 1.6s linear infinite}@keyframes fl{to{stroke-dashoffset:-24}}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:2.5rem;align-items:center}.hv .t{font-size:14px}.hv .t2{font-size:13px}.hv{width:100%;height:auto;display:block;border-radius:14px}.hv .ln{opacity:.45}.ar{fill:var(--a1)}.hv .tw{fill:#fff}.pk{fill:#fff;offset-path:path('M64 64H356V190H64');offset-rotate:0deg;animation:fl 9s linear infinite}.p2{animation-delay:-3s}.p3{animation-delay:-6s}@keyframes fl{from{offset-distance:0%}to{offset-distance:100%}}
 .pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}.pil{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:1.2rem}.pil i{font:700 .85rem var(--disp);font-style:normal;color:var(--a1)}.pil h3{font:600 1.15rem var(--disp);margin:.3rem 0}.pil p{color:var(--soft);font-size:.95rem}
 .cta{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-top:3rem;padding:1.6rem 1.8rem;border-radius:var(--r);background:var(--a1);color:var(--on)}.cta h3{font:700 1.4rem var(--disp)}.cta p{margin:.3rem 0 0;opacity:.92}.cta .btn{background:var(--on);color:var(--a1)}
 .filters{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 1.2rem}.chip{font:600 .85rem var(--sans);padding:.4rem 1rem;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--soft);cursor:pointer}.chip.on{background:var(--a1);color:var(--on);border-color:var(--a1)}
 .cform{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:640px;margin-top:2rem}.cform label{display:flex;flex-direction:column;gap:.3rem;font-size:.9rem;color:var(--soft)}.cform .wide{grid-column:1/-1}.cform input,.cform textarea{font:inherit;padding:.6rem .8rem;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg)}.cform button{justify-self:start;border:0;cursor:pointer;font:inherit;font-weight:600}
 .card.hide{display:none}.vis.real{background:#0d0f1f;object-fit:contain}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.pillars{grid-template-columns:minmax(0,1fr)}.cform{grid-template-columns:minmax(0,1fr)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.pk{display:none}*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 @media(max-width:760px){.cards{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 :root{--bg:#0b1220;--card:#121c2e;--line:#243349;--fg:#e8eef7;--soft:#c3cfdf;--muted:#9fb0c6;--a1:#5fd3c0;--a2:#2f6f8f;--on:#06201c;--vbg:#0e1a2b;--vtx:#9fb0c6;--warn:#ff8a73;--chip:#0e1a2b;--r:10px;--sans:Inter,system-ui,sans-serif;--disp:Inter,system-ui,sans-serif}
 .side{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem max(20px,calc((100vw - 1040px)/2));background:rgba(11,18,32,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);flex-wrap:wrap}
@@ -68,15 +68,16 @@ h1{font:700 clamp(2rem,5.2vw,3.4rem)/1.1 var(--disp);letter-spacing:-.02em;max-w
   <p class="actions"><a class="btn" href="#projects">See projects</a><a class="btn ghost" href="#contact">Contact me</a></p></div>
   <div class="hvw"><svg class="hv" viewBox="0 0 420 300" role="img" aria-label="Illustration of a data pipeline: open data, S3, Glue, dbt tests, Athena, dashboard">
 <rect class="vb" width="420" height="300" rx="14"/>
-<g class="hl-g"><path class="ln flow" d="M60 60H150M230 60H300M340 100V150M300 190H230M150 190H90M60 100V150" /></g>
-<g><rect class="fa" x="14" y="36" width="92" height="48" rx="8"/><text class="t" x="60" y="64" text-anchor="middle">open data</text>
-<rect class="fb" x="150" y="36" width="92" height="48" rx="8"/><text class="t" x="196" y="64" text-anchor="middle">S3 raw</text>
-<rect class="fa" x="300" y="36" width="92" height="48" rx="8"/><text class="t" x="346" y="64" text-anchor="middle">Glue</text>
-<rect class="fb" x="300" y="166" width="92" height="48" rx="8"/><text class="t" x="346" y="194" text-anchor="middle">dbt</text>
-<rect class="fa" x="150" y="166" width="92" height="48" rx="8"/><text class="t" x="196" y="194" text-anchor="middle">Athena</text>
-<rect class="fb" x="14" y="166" width="92" height="48" rx="8"/><text class="t" x="60" y="194" text-anchor="middle">dashboard</text></g>
-<path class="ln flow" d="M242 190H300M106 190H150M106 60H150M242 60H300M346 84V166M60 84V166" />
-<text class="t2" x="14" y="268">23 data 23 tests ✓ · cost ≈ 0.006 USD · Terraform state on S3</text></svg></div>
+<path class="ln" d="M64 64H356V190H64"/>
+<path class="ar" d="M152 58l8 6-8 6zM298 58l8 6-8 6zM350 154l6 8 6-8zM268 184l-8 6 8 6zM122 184l-8 6 8 6z"/>
+<circle class="pk" r="4.5"/><circle class="pk p2" r="4.5"/><circle class="pk p3" r="4.5"/>
+<g><rect class="fa" x="18" y="40" width="92" height="48" rx="8"/><text class="t" x="64" y="69" text-anchor="middle">open data</text>
+<rect class="fb" x="164" y="40" width="92" height="48" rx="8"/><text class="t tw" x="210" y="69" text-anchor="middle">S3 raw</text>
+<rect class="fa" x="310" y="40" width="92" height="48" rx="8"/><text class="t" x="356" y="69" text-anchor="middle">Glue</text>
+<rect class="fb" x="18" y="166" width="92" height="48" rx="8"/><text class="t tw" x="64" y="195" text-anchor="middle">dashboard</text>
+<rect class="fa" x="164" y="166" width="92" height="48" rx="8"/><text class="t" x="210" y="195" text-anchor="middle">Athena</text>
+<rect class="fb" x="310" y="166" width="92" height="48" rx="8"/><text class="t tw" x="356" y="195" text-anchor="middle">dbt</text></g>
+<text class="t2" x="210" y="262" text-anchor="middle">23 data tests ✓ · cost ≈ 0.006 USD · Terraform state on S3</text></svg></div>
  </div>
  <ul class="stats"><li class="rv"><b>23</b><span>dbt data tests passing on DuckDB and Athena</span></li><li class="rv"><b>≈0.006 USD</b><span>measured Athena cost of the pipeline</span></li><li class="rv"><b>≈29×</b><span>CUDA filter vs sequential C</span></li><li class="rv"><b>8</b><span>public repositories with README</span></li></ul>
  <h2>What I do</h2>
